@@ -1,0 +1,17 @@
+# Data & artifacts
+data/
+models/
+
+# Python / env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
